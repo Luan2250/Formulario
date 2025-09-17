@@ -1,0 +1,36 @@
+body{background-color: rgb(0, 0, 0);}
+
+
+input {
+    margin-top: 5px;
+    display: block;
+    margin: 0;
+    border: 0px;
+    border-bottom: solid 1px }
+    input:focus { border: solid 1px limegreen;
+      outline: none
+    }
+    
+    input:hover
+    {
+         border: solid 1px red
+        }
+.pai
+{
+    height: 60vh;
+    width: 57vh;
+    background-color: aliceblue;
+    position: fixed;
+    margin-left: 70vh;
+}
+#formulario
+{
+    font-size: 5em;
+    color: rgb(163, 62, 209);
+   text-align: center;
+}
+#submit
+{
+  text-decoration: dashed;
+  
+}
